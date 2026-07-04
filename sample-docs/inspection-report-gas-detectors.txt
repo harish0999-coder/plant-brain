@@ -1,0 +1,26 @@
+Quarterly Inspection Report — Gas Detection Systems, Coke Oven Plant
+Report Ref: INSP-Q1-2025-COB
+Inspector: Quality & Safety Audit Cell
+
+Scope: Functional verification of fixed gas detectors GD-12 through GD-18 covering Coke Oven
+Battery 3 (COB-3) sub-structure and surrounding zones.
+
+Summary of Findings:
+  - GD-14: Functional. Calibration last verified 11 months ago (calibration interval per OEM
+    manual is 12 months — due for recalibration within 30 days).
+  - GD-15: Non-functional, flagged faulty since prior quarter. Replacement Work Order WO-5587
+    raised but not closed. No interim manual gas-testing protocol has been documented for the
+    GD-15 coverage zone in the interim period.
+  - GD-16, GD-17, GD-18: Functional, within calibration window.
+  - No standardized escalation procedure was found linking a gas detector reading above the
+    facility's internal action threshold (set informally at 50 ppm CO by shift convention, not
+    documented in any controlled procedure) to a mandatory operational response such as
+    evacuation or permit suspension.
+  - Permit-to-work records (Hot Work Permit HW-2291 and similar) are stored in a separate system
+    from gas detector logs and shift handover notes; no cross-reference exists today between
+    active hot work permits and real-time gas readings for the same zone.
+
+Recommendation: Establish a documented, auditable linkage between gas detector alarm thresholds
+and operational decisions (per OISD-118 Section 6.1), close WO-5587 on priority, and update
+SP-CO-07 to require a Confined Space Entry Permit, continuous gas monitoring log, and standby
+attendant for COB-3 sub-structure access, in line with OISD-118 Section 4.2.

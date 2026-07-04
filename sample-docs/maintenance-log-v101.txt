@@ -1,0 +1,32 @@
+Maintenance Register — Coke Oven Battery 3 (COB-3)
+Equipment Tags Referenced: PV-301, PV-302, GD-14, GD-15
+
+Entry 1 — 14/01/2025, Shift B
+  Technician: R. Naidu
+  Activity: Routine sub-structure access per SP-CO-07 for PV-301 inspection.
+  Findings: PV-301 reading nominal. GD-14 gas detector showed a brief spike to 38 ppm CO,
+  cleared within 4 minutes. Not logged as an alarm event; verbal note only to outgoing shift.
+  Hot work was in progress nearby (welding repair on adjacent flue duct, Permit HW-2291) at the
+  same time as this access.
+
+Entry 2 — 14/01/2025, Shift B (handover note)
+  Outgoing shift mentioned GD-14 spike verbally to incoming shift. No written entry in shift log.
+  No escalation to safety officer recorded.
+
+Entry 3 — 15/01/2025, Shift A
+  Technician: P. Mishra
+  Activity: PV-302 pressure relief valve inspection.
+  Findings: PV-302 operating within normal band. Visual inspection only, no gas reading taken at
+  access point (gas detector GD-15 was reported faulty, replacement requested via Work Order
+  WO-5587, not yet completed).
+
+Entry 4 — 18/01/2025, Shift C
+  Technician: R. Naidu
+  Activity: Routine sub-structure access.
+  Findings: Gas detector GD-14 reading 41 ppm CO at entry, slightly above normal baseline of
+  ~10-15 ppm for this location. Logged as routine reading, no further action taken. No standby
+  attendant was posted for this access, consistent with current SP-CO-07 (Rev.4), which does not
+  mandate one.
+
+Work Order WO-5587 (open): Replace faulty gas detector GD-15 — raised 15/01/2025, still pending
+parts as of this register's last update.

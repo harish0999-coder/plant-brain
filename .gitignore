@@ -1,0 +1,9 @@
+node_modules/
+deck/node_modules/
+deck/package-lock.json
+deck/*.pdf
+deck/slide-*.jpg
+.env
+*.log
+data/store.json
+.DS_Store

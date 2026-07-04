@@ -1,0 +1,31 @@
+OISD-118 — Confined Space Entry and Hot Work Safety Standard (Reference Excerpt)
+Issuing Authority: Oil Industry Safety Directorate (OISD)
+Applicable To: Hydrocarbon, steel, and process industry facilities
+
+Section 4.2 — Confined Space Entry
+No personnel shall enter a confined space (including coke oven battery sub-structures, gas
+collection mains, vessels, and pits) unless a valid Confined Space Entry Permit has been issued.
+The permit shall require:
+  (a) Continuous gas monitoring for H2S, CO, and O2 levels at the point of entry, logged at
+      intervals not exceeding 15 minutes;
+  (b) A dedicated standby attendant stationed outside the confined space at all times during entry;
+  (c) Isolation and lock-out of all connecting process lines that could introduce hazardous gas;
+  (d) Verification that no Hot Work Permit is concurrently active within 15 metres of the confined
+      space entry point, unless a documented risk assessment explicitly approves the overlap.
+
+Section 4.5 — Hot Work Near Gas-Bearing Equipment
+Hot work permits (welding, cutting, grinding) shall not be issued within 15 metres of equipment
+with a history of gas pressure excursions in the preceding 30 days, unless gas levels at the work
+location have been verified safe within the preceding 30 minutes and continuous monitoring is
+maintained for the duration of the work.
+
+Section 6.1 — Sensor-to-Decision Linkage
+Facilities shall maintain a documented escalation procedure linking automated gas/pressure sensor
+alarms to an operational decision within a defined response window. A sensor alarm that is
+acknowledged but not linked to a documented operational action (e.g. evacuation, isolation, permit
+suspension) within the response window shall be treated as a reportable near-miss.
+
+Section 8.3 — Incident Reporting
+Any incident involving entrapped or accumulated hazardous gas in a confined space, vessel, or
+sub-structure must be reported to the facility safety officer within 1 hour and to the relevant state
+factory inspectorate within 24 hours, per Factory Act 1948, Section 88.

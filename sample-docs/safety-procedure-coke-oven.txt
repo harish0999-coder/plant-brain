@@ -1,0 +1,33 @@
+Facility Safety Procedure SP-CO-07
+Title: Coke Oven Battery 3 — Routine Sub-Structure Access Procedure
+Equipment Tag: COB-3
+Revision: 4 (supersedes Rev.3 dated 2 years ago)
+Owner: Shift Safety Officer, Coke Oven Plant
+
+1. Purpose
+This procedure governs routine access by maintenance personnel to the sub-structure of Coke Oven
+Battery 3 (COB-3) for inspection of gas collection mains and pressure relief valves PV-301 and PV-302.
+
+2. Pre-Entry Checklist
+  2.1 Confirm shift handover log has no open entries for COB-3 in the preceding 8 hours.
+  2.2 Confirm PV-301 and PV-302 gas pressure readings are within the green operating band on the
+      SCADA trend display.
+  2.3 Notify the area supervisor before entry.
+
+3. Entry Conditions
+  3.1 Entry is permitted between 06:00 and 18:00 shift hours only.
+  3.2 A gas detector reading shall be taken at the access point immediately prior to entry.
+  3.3 If a hot work activity is scheduled elsewhere on COB-3 the same day, the maintenance lead
+      should coordinate timing to avoid conflict where practical.
+
+4. During Access
+  4.1 Personnel should remain inside the sub-structure for no longer than 30 minutes per visit.
+  4.2 If unusual odour or hissing sound is noted, personnel should exit and inform the supervisor.
+
+5. Post-Access
+  5.1 Log the visit in the maintenance register with start/end time and findings.
+  5.2 Any anomaly noted should be flagged to the next shift during handover.
+
+Note: This revision does not currently reference a formal Confined Space Entry Permit requirement,
+continuous gas monitoring logging interval, or a standby attendant requirement for COB-3
+sub-structure access, pending update against OISD-118 Section 4.2.

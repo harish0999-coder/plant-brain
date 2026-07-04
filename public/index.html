@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Plant Brain — Industrial Knowledge Intelligence</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-mark">PB</span>
+        <div class="brand-text">
+          <span class="brand-title">Plant Brain</span>
+          <span class="brand-sub">Unified Asset &amp; Operations Knowledge Intelligence</span>
+        </div>
+      </div>
+      <div class="status" id="statusPill">checking status…</div>
+    </header>
+
+    <nav class="tabs" id="tabs">
+      <button class="tab active" data-tab="ingest">01 — Ingest</button>
+      <button class="tab" data-tab="copilot">02 — Copilot</button>
+      <button class="tab" data-tab="graph">03 — Knowledge Graph</button>
+      <button class="tab" data-tab="compliance">04 — Compliance Gaps</button>
+    </nav>
+
+    <main class="panels">
+
+      <section class="panel active" id="panel-ingest">
+        <div class="panel-grid">
+          <div class="card">
+            <h2>Ingest a document</h2>
+            <p class="muted">Drawings, maintenance records, safety procedures, inspection reports, regulatory references — PDF or text.</p>
+            <form id="ingestForm">
+              <label class="dropzone" id="dropzone">
+                <input type="file" id="fileInput" accept=".pdf,.txt,.md" hidden />
+                <span id="dropzoneLabel">Drop a file here, or click to browse</span>
+              </label>
+              <div class="or-divider">— or paste text —</div>
+              <input type="text" id="pasteFilename" placeholder="Filename (e.g. sp-co-07.txt)" />
+              <textarea id="pasteText" rows="5" placeholder="Paste document text here…"></textarea>
+              <button type="submit" class="btn-primary" id="ingestBtn">Ingest document</button>
+            </form>
+            <div id="ingestResult" class="result-box hidden"></div>
+          </div>
+
+          <div class="card">
+            <h2>Ingested corpus</h2>
+            <p class="muted">Every document is chunked, embedded, and run through entity/relation extraction into the knowledge graph.</p>
+            <div id="docList" class="doc-list">
+              <div class="empty-state">No documents ingested yet.</div>
+            </div>
+            <button class="btn-secondary" id="seedBtn">Load sample industrial corpus</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel" id="panel-copilot">
+        <div class="card chat-card">
+          <h2>Expert Knowledge Copilot</h2>
+          <p class="muted">Ask operational, maintenance, or compliance questions across the ingested corpus. Answers are grounded with source citations and a confidence score.</p>
+          <div class="chat-log" id="chatLog">
+            <div class="empty-state">Ask something like: "Does our current COB-3 access procedure meet OISD-118 confined space requirements?"</div>
+          </div>
+          <form id="queryForm" class="query-form">
+            <input type="text" id="queryInput" placeholder="Ask the copilot…" autocomplete="off" />
+            <button type="submit" class="btn-primary">Ask</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="panel" id="panel-graph">
+        <div class="card graph-card">
+          <h2>Knowledge Graph</h2>
+          <p class="muted">Entities and relations extracted across the ingested corpus — equipment, regulations, personnel, dates, and how documents connect them.</p>
+          <div class="graph-wrap">
+            <svg id="graphSvg" viewBox="0 0 900 560" preserveAspectRatio="xMidYMid meet"></svg>
+          </div>
+          <div class="legend" id="graphLegend"></div>
+        </div>
+      </section>
+
+      <section class="panel" id="panel-compliance">
+        <div class="card">
+          <h2>Compliance Gap Agent</h2>
+          <p class="muted">Cross-references regulatory reference documents against ingested procedures/inspection reports to flag likely compliance gaps before an audit does.</p>
+          <button class="btn-primary" id="runComplianceBtn">Run compliance scan</button>
+          <div id="complianceResult" class="compliance-list"></div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="footer">
+      Built for ET AI Hackathon 2026 — Problem Statement #8: AI for Industrial Knowledge Intelligence
+    </footer>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>
